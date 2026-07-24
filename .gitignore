@@ -216,3 +216,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project-specific
+.fastembed_cache/
+fastembed_cache/
+
+# Benchmark results are committed as evidence - do not ignore
+!benchmark/results/*.csv
+!benchmark/results/*.json

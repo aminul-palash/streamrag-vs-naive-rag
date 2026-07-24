@@ -1,0 +1,21 @@
+id,path,ttft_ms,total_ms,retrieval_ms,tool_ms,overlapped,prompt_tokens,completion_tokens,total_tokens,calls,cost_usd,score,correct,question
+1,naive,629.8,689.5,305.2,175.4,False,1650,36,1686,2,0.001002,1.0,True,Who created FastAPI?
+1,stream,701.7,1475.8,307.0,494.6,True,1650,38,1688,2,0.001004,1.0,True,Who created FastAPI?
+2,stream,863.8,939.1,308.3,695.9,True,2000,230,2230,2,0.001362,1.0,True,"Which two libraries is FastAPI built on, and what does each handle?"
+2,naive,931.1,1127.7,307.3,444.5,False,2000,210,2210,2,0.001346,1.0,True,"Which two libraries is FastAPI built on, and what does each handle?"
+3,naive,971.8,977.3,307.5,354.7,False,1826,32,1858,2,0.001103,1.0,True,At what URL path is the Swagger UI documentation served?
+3,stream,1354.8,1408.1,308.0,440.3,True,1826,32,1858,2,0.001103,1.0,True,At what URL path is the Swagger UI documentation served?
+4,stream,1162.6,7610.5,310.2,314.6,True,1862,84,1946,2,0.001165,1.0,True,"At what URL path is ReDoc served, and where is the raw OpenAPI schema?"
+4,naive,746.1,854.3,309.3,226.0,False,1862,82,1944,2,0.001163,1.0,True,"At what URL path is ReDoc served, and where is the raw OpenAPI schema?"
+5,naive,804.4,1537.5,308.8,239.8,False,1898,22,1920,2,0.001137,1.0,True,What HTTP status code does FastAPI return when a path parameter fails type validation?
+5,stream,490.4,589.8,309.7,280.5,True,1898,22,1920,2,0.001137,1.0,True,What HTTP status code does FastAPI return when a path parameter fails type validation?
+6,stream,5997.0,6026.9,309.1,5820.2,True,1879,336,2215,2,0.001374,1.0,True,Why should /users/me be declared before /users/{user_id}?
+6,naive,1447.1,1452.1,309.0,809.9,False,1879,336,2215,2,0.001374,1.0,True,Why should /users/me be declared before /users/{user_id}?
+7,naive,1451.2,1611.3,305.4,835.5,False,1896,622,2518,2,0.00161,1.0,True,How do you make a query parameter optional?
+7,stream,1017.1,1127.3,305.9,840.1,True,1896,520,2416,2,0.001529,1.0,True,How do you make a query parameter optional?
+8,stream,912.1,1118.4,309.3,474.9,True,2165,441,2606,2,0.001626,1.0,True,How do you declare a JSON request body in FastAPI?
+8,naive,1392.4,1495.9,308.0,708.6,False,2165,435,2600,2,0.001621,1.0,True,How do you declare a JSON request body in FastAPI?
+9,naive,1175.3,1289.9,309.8,653.4,False,2066,257,2323,2,0.001422,1.0,True,"What is the default HTTP status code for a successful FastAPI response, and how do you change it?"
+9,stream,709.3,890.3,309.7,409.3,True,2066,161,2227,2,0.001346,1.0,True,"What is the default HTTP status code for a successful FastAPI response, and how do you change it?"
+10,stream,677.0,728.0,308.0,335.3,True,1786,86,1872,2,0.001122,1.0,True,How do you return a 404 'not found' error to the client?
+10,naive,724.8,766.1,307.5,210.4,False,1786,78,1864,2,0.001115,1.0,True,How do you return a 404 'not found' error to the client?

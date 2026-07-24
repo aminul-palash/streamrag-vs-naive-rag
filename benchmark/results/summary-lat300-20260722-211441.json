@@ -1,0 +1,38 @@
+{
+  "generated_at": "2026-07-22T21:14:41",
+  "sim_latency_ms": 300,
+  "tools": true,
+  "wall_seconds": 409.41,
+  "paths": {
+    "naive": {
+      "n": 10,
+      "failures": 0,
+      "median_ttft_ms": 951.45,
+      "median_total_ms": 1208.8,
+      "avg_ttft_ms": 1027.4,
+      "avg_total_ms": 1180.16,
+      "avg_retrieval_ms": 307.78,
+      "avg_total_tokens": 2113.8,
+      "avg_calls": 2,
+      "total_cost_usd": 0.012893,
+      "avg_cost_usd": 0.0,
+      "accuracy": 1.0,
+      "correct_rate": 1.0
+    },
+    "stream": {
+      "n": 10,
+      "failures": 0,
+      "median_ttft_ms": 887.95,
+      "median_total_ms": 1122.85,
+      "avg_ttft_ms": 1388.58,
+      "avg_total_ms": 2191.42,
+      "avg_retrieval_ms": 308.52,
+      "avg_total_tokens": 2097.8,
+      "avg_calls": 2,
+      "total_cost_usd": 0.012768,
+      "avg_cost_usd": 0.0,
+      "accuracy": 1.0,
+      "correct_rate": 1.0
+    }
+  }
+}

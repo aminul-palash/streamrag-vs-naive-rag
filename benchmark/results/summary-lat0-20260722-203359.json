@@ -1,0 +1,34 @@
+{
+  "generated_at": "2026-07-22T20:33:59",
+  "sim_latency_ms": 0,
+  "tools": true,
+  "wall_seconds": 419.49,
+  "paths": {
+    "naive": {
+      "n": 10,
+      "failures": 0,
+      "avg_ttft_ms": 3651.39,
+      "avg_total_ms": 3730.84,
+      "avg_retrieval_ms": 8.34,
+      "avg_total_tokens": 2106.2,
+      "avg_calls": 2,
+      "total_cost_usd": 0.012834,
+      "avg_cost_usd": 0.0,
+      "accuracy": 1.0,
+      "correct_rate": 1.0
+    },
+    "stream": {
+      "n": 10,
+      "failures": 0,
+      "avg_ttft_ms": 641.8,
+      "avg_total_ms": 723.62,
+      "avg_retrieval_ms": 9.22,
+      "avg_total_tokens": 2099.6,
+      "avg_calls": 2,
+      "total_cost_usd": 0.012781,
+      "avg_cost_usd": 0.0,
+      "accuracy": 1.0,
+      "correct_rate": 1.0
+    }
+  }
+}

@@ -1,0 +1,17 @@
+# --- Core web ---
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-dotenv==1.0.1
+pydantic==2.10.4
+
+# --- LLM (generation only) ---
+groq>=1.5.0
+
+# --- Local embeddings (no PyTorch; ONNX runtime) ---
+# 0.8.0 ships cp313 wheels for all deps (mmh3 5.x, onnxruntime, tokenizers) so no
+# C compiler is required on Windows/Python 3.13.
+fastembed>=0.8.0
+numpy>=2.2
+
+# --- OS certificate trust (fixes HuggingFace TLS behind AV/proxy on Windows) ---
+truststore>=0.10.0

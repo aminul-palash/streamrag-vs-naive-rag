@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "question": "Who created FastAPI?",
+    "expected": "Sebastián Ramírez, known online as tiangolo.",
+    "source": "01-introduction.md"
+  },
+  {
+    "id": 2,
+    "question": "Which two libraries is FastAPI built on, and what does each handle?",
+    "expected": "Starlette handles the web parts (routing, requests, responses, ASGI) and Pydantic handles the data parts (validation and serialization).",
+    "source": "01-introduction.md"
+  },
+  {
+    "id": 3,
+    "question": "At what URL path is the Swagger UI documentation served?",
+    "expected": "At /docs.",
+    "source": "02-interactive-docs.md"
+  },
+  {
+    "id": 4,
+    "question": "At what URL path is ReDoc served, and where is the raw OpenAPI schema?",
+    "expected": "ReDoc is served at /redoc and the OpenAPI schema is served as JSON at /openapi.json.",
+    "source": "02-interactive-docs.md"
+  },
+  {
+    "id": 5,
+    "question": "What HTTP status code does FastAPI return when a path parameter fails type validation?",
+    "expected": "422 Unprocessable Entity.",
+    "source": "03-path-parameters.md"
+  },
+  {
+    "id": 6,
+    "question": "Why should /users/me be declared before /users/{user_id}?",
+    "expected": "Because paths are matched in order; otherwise /users/me would be captured by the variable route with user_id set to 'me'.",
+    "source": "03-path-parameters.md"
+  },
+  {
+    "id": 7,
+    "question": "How do you make a query parameter optional?",
+    "expected": "Give it a default value (for example None), which makes it optional; a parameter with no default is required.",
+    "source": "04-query-parameters.md"
+  },
+  {
+    "id": 8,
+    "question": "How do you declare a JSON request body in FastAPI?",
+    "expected": "Declare a Pydantic BaseModel and use it as a type hint on a function parameter; FastAPI treats Pydantic models as the request body.",
+    "source": "05-request-body.md"
+  },
+  {
+    "id": 9,
+    "question": "What is the default HTTP status code for a successful FastAPI response, and how do you change it?",
+    "expected": "The default is 200 OK; you change it with the status_code parameter on the path operation decorator (e.g. status.HTTP_201_CREATED).",
+    "source": "06-response-model-status.md"
+  },
+  {
+    "id": 10,
+    "question": "How do you return a 404 'not found' error to the client?",
+    "expected": "Raise HTTPException with status_code=404 and a detail message, e.g. raise HTTPException(status_code=404, detail='Item not found').",
+    "source": "07-error-handling.md"
+  },
+  {
+    "id": 11,
+    "question": "What does a dependency that uses 'yield' let you do?",
+    "expected": "Run setup code before the yield and teardown code after the response is sent, such as opening and reliably closing a database session.",
+    "source": "08-dependencies.md"
+  },
+  {
+    "id": 12,
+    "question": "What happens if you define a path operation with a plain 'def' instead of 'async def'?",
+    "expected": "FastAPI runs it in an external threadpool so a blocking call inside it does not block the event loop.",
+    "source": "09-async-background.md"
+  },
+  {
+    "id": 13,
+    "question": "What are BackgroundTasks used for?",
+    "expected": "To run work after the response has been returned to the client, such as sending an email or writing a log.",
+    "source": "09-async-background.md"
+  },
+  {
+    "id": 14,
+    "question": "Which middleware class enables CORS, and what does allow_origins control?",
+    "expected": "CORSMiddleware enables CORS; allow_origins is the list of origins permitted to make cross-origin requests.",
+    "source": "10-middleware-cors.md"
+  },
+  {
+    "id": 15,
+    "question": "How does the response_model help with security?",
+    "expected": "It filters the outgoing data to only the fields in the model, so fields like a password that are not in the response model are stripped from the response automatically.",
+    "source": "06-response-model-status.md"
+  }
+]
